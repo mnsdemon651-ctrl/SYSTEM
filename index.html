@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SYSTEM | The New Era</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  background:#080810;
+  color:#fff;
+  font-family:Arial,sans-serif;
+  min-height:100vh;
+}
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:22px 8%;
+  border-bottom:1px solid #25243b;
+}
+.logo{
+  font-size:25px;
+  font-weight:900;
+  letter-spacing:4px;
+  color:#b58aff;
+}
+nav a{
+  color:#aaa;
+  text-decoration:none;
+  margin-left:18px;
+  font-size:13px;
+}
+.hero{
+  min-height:75vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:30px 20px;
+  background:radial-gradient(ellipse at center,#282044 0%,#10101c 42%,#080810 75%);
+}
+.tag{
+  color:#bd9aff;
+  border:1px solid #7653a9;
+  padding:9px 18px;
+  border-radius:30px;
+  font-size:11px;
+  letter-spacing:3px;
+  margin-bottom:28px;
+}
+h1{
+  font-size:clamp(55px,13vw,100px);
+  letter-spacing:8px;
+  font-weight:900;
+  text-shadow:0 0 35px #9b60ff88;
+}
+.subtitle{
+  color:#aaa;
+  margin:18px 0 30px;
+  letter-spacing:2px;
+  font-size:13px;
+}
+.btn{
+  display:inline-block;
+  padding:15px 32px;
+  background:#a36bff;
+  color:#090710;
+  text-decoration:none;
+  font-weight:bold;
+  border-radius:5px;
+  transition:.3s;
+}
+.btn:hover{
+  background:#fff;
+  transform:translateY(-4px);
+  box-shadow:0 0 25px #a36bff88;
+}
+section{
+  padding:65px 8%;
+  text-align:center;
+}
+h2{
+  font-size:25px;
+  letter-spacing:3px;
+  margin-bottom:15px;
+}
+.description{
+  color:#999;
+  font-size:14px;
+  line-height:1.8;
+  max-width:550px;
+  margin:0 auto;
+}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+  gap:18px;
+  margin-top:35px;
+}
+.card{
+  background:#11111e;
+  border:1px solid #29263e;
+  border-radius:12px;
+  padding:30px 18px;
+  transition:.3s;
+}
+.card:hover{
+  border-color:#a36bff;
+  transform:translateY(-6px);
+}
+.card h3{
+  color:#c3a0ff;
+  margin-bottom:12px;
+}
+.card p{
+  color:#999;
+  font-size:13px;
+  line-height:1.7;
+}
+footer{
+  text-align:center;
+  padding:28px;
+  border-top:1px solid #25243b;
+  color:#666;
+  font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SYSTEM.</div>
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#features">FEATURES</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <div class="tag">WELCOME TO THE NEW ERA</div>
+  <h1>SYSTEM</h1>
+  <p class="subtitle">BEYOND THE LIMITS. BEYOND THE ORDINARY.</p>
+  <a href="#about" class="btn">DISCOVER MORE</a>
+</div>
+
+<section id="about">
+  <h2>ABOUT SYSTEM</h2>
+  <p class="description">
+    A new world. A new beginning.
+    Explore a unique digital experience
+    where imagination meets technology.
+  </p>
+</section>
+
+<section id="features">
+  <h2>OUR FEATURES</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>01 / DESIGN</h3>
+      <p>A modern dark interface with a unique visual identity.</p>
+    </div>
+    <div class="card">
+      <h3>02 / EXPERIENCE</h3>
+      <p>Smooth animations and an immersive experience.</p>
+    </div>
+    <div class="card">
+      <h3>03 / FUTURE</h3>
+      <p>A new vision built for a new digital era.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 EMPIRE SYSTEM. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
